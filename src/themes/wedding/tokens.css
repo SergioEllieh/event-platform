@@ -1,0 +1,15 @@
+/* Wedding theme: ivory / cream / gold, romantic + luxury, serif display */
+:root[data-theme="wedding"] {
+  --eh-base: #faf6ef;
+  --eh-surface: #ffffff;
+  --eh-surface-muted: #f3ead9;
+  --eh-ink: #2c241a;
+  --eh-ink-muted: #6b5d47;
+  --eh-accent: #b6863d;
+  --eh-accent-contrast: #ffffff;
+  --eh-border: #e6d9bf;
+  --eh-font-display: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --eh-font-body: "Cormorant Garamond", Georgia, serif;
+  --eh-radius: 2px;
+  --eh-shadow: 0 20px 60px -25px rgba(44, 36, 26, 0.35);
+}

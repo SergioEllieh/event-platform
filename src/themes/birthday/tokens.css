@@ -1,0 +1,15 @@
+/* Birthday theme: fun, colorful, energetic */
+:root[data-theme="birthday"] {
+  --eh-base: #fff8f0;
+  --eh-surface: #ffffff;
+  --eh-surface-muted: #fef0d9;
+  --eh-ink: #241b3a;
+  --eh-ink-muted: #6a5f8a;
+  --eh-accent: #ff5da2;
+  --eh-accent-contrast: #ffffff;
+  --eh-border: #ffd7ea;
+  --eh-font-display: "Baloo 2", "Poppins", system-ui, sans-serif;
+  --eh-font-body: "Poppins", system-ui, sans-serif;
+  --eh-radius: 24px;
+  --eh-shadow: 0 16px 36px -18px rgba(255, 93, 162, 0.45);
+}

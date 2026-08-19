@@ -1,0 +1,16 @@
+/* Basketball theme: dark, athletic, scoreboard-inspired -- deliberately not
+   a recolor of the wedding/engagement/birthday themes. */
+:root[data-theme="basketball"] {
+  --eh-base: #0b0d10;
+  --eh-surface: #16191d;
+  --eh-surface-muted: #1f2328;
+  --eh-ink: #f4f5f6;
+  --eh-ink-muted: #9aa1a8;
+  --eh-accent: #ff6b1a;
+  --eh-accent-contrast: #0b0d10;
+  --eh-border: #2a2f35;
+  --eh-font-display: "Rajdhani", "Barlow Condensed", system-ui, sans-serif;
+  --eh-font-body: "Barlow", system-ui, sans-serif;
+  --eh-radius: 4px;
+  --eh-shadow: 0 20px 50px -20px rgba(255, 107, 26, 0.35);
+}

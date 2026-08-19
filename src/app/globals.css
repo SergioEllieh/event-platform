@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Every theme's tokens are loaded once globally; only the one matching
+   [data-theme] on the event layout's root element actually applies,
+   because each block is scoped under :root[data-theme="..."]. */
+@import "../themes/wedding/tokens.css";
+@import "../themes/engagement/tokens.css";
+@import "../themes/birthday/tokens.css";
+@import "../themes/basketball/tokens.css";
+
+:root {
+  /* Fallback tokens for admin/developer surfaces, which are deliberately
+     theme-independent (they're the SaaS chrome, not a guest-facing theme). */
+  --eh-base: #f7f7f8;
+  --eh-surface: #ffffff;
+  --eh-surface-muted: #eef0f3;
+  --eh-ink: #16181d;
+  --eh-ink-muted: #6b7280;
+  --eh-accent: #4f46e5;
+  --eh-accent-contrast: #ffffff;
+  --eh-border: #e5e7eb;
+  --eh-font-display: system-ui, sans-serif;
+  --eh-font-body: system-ui, sans-serif;
+  --eh-radius: 10px;
+  --eh-shadow: 0 12px 30px -16px rgba(0, 0, 0, 0.25);
+}
+
+body {
+  background: var(--eh-base);
+  color: var(--eh-ink);
+}

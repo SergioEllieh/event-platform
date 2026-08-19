@@ -1,0 +1,15 @@
+/* Engagement theme: champagne / blush / neutral, modern + sophisticated */
+:root[data-theme="engagement"] {
+  --eh-base: #fbf3f0;
+  --eh-surface: #ffffff;
+  --eh-surface-muted: #f3e2da;
+  --eh-ink: #3a2c2a;
+  --eh-ink-muted: #8a6f68;
+  --eh-accent: #c98a76;
+  --eh-accent-contrast: #ffffff;
+  --eh-border: #ecd6cc;
+  --eh-font-display: "Marcellus", "Cormorant Garamond", Georgia, serif;
+  --eh-font-body: "Inter", system-ui, sans-serif;
+  --eh-radius: 12px;
+  --eh-shadow: 0 16px 40px -20px rgba(58, 44, 42, 0.3);
+}
